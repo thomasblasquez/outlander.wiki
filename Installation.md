@@ -16,7 +16,7 @@ Outlander is installed using [Wabbajack](https://www.wabbajack.org/), a free too
 4. Download the `Outlander.wabbajack` file from the [latest releases](https://github.com/thomasblasquez/outlander/releases).
 5. Open the file with Wabbajack, and select the installation folder you created in step 3.
 6. Allow the installer to run. If you do not have Nexus Premium, Wabbajack will guide you through downloading each file you need. However, I highly recommend getting Nexus Premium if you are able.
-  - If you have any issues during this process, ask for help in #outlander-support in the [Discord](https://www.discord.gg/9fhSPjnwHh). Make sure to check the FAQ first!
+  a. If you have any issues during this process, ask for help in #outlander-support in the [Discord](https://www.discord.gg/9fhSPjnwHh). Make sure to check the FAQ first!
 7. Once the installer has finished, open up your `Outlander` folder, then `Stock Game Folder`, and run `MWSE-Update.exe`.
 8. Launch `Mod Organizer 2.exe` from your `Outlander` folder, make sure Morrowind is selected in the executables dropdown, and hit run.
 9. Enjoy!!!
