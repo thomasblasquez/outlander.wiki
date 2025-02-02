@@ -1,4 +1,4 @@
-Welcome to the outlander wiki!
+Welcome to the Outlander wiki!
 
 - Installation
 - Gameplay
