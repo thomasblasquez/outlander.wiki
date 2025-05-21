@@ -1,5 +1,1 @@
-Welcome to the Outlander wiki!
-
-- Installation
-- Gameplay
-- Customization and Development
+<sub>Warning: These wiki pages may only apply to Outlander Preview v4.1.1</sub>
