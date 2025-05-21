@@ -1,4 +1,4 @@
-Outlander is installed using [Wabbajack](https://www.wabbajack.org/), a free tool that can automatically install modlists. Please keep in mind that you need Nexus Premium for mods to download automatically, otherwise you will need to hit download on each mod. Wabbajack will guide you through this process.
+Outlander is installed using [Wabbajack](https://www.wabbajack.org/), a free tool that can automatically install mod lists. Please keep in mind that you need Nexus Premium for mods to download automatically, otherwise you will need to hit download on each mod. Wabbajack will guide you through this process.
 
 # Requirements
 ### Install these BEFORE Outlander!
@@ -13,10 +13,11 @@ Outlander is installed using [Wabbajack](https://www.wabbajack.org/), a free too
 1. Make sure you have all of the requirements installed!
 2. Run Morrowind to the main menu at least once, then exit to desktop.
 3. Create a folder on the same drive Morrowind is installed. This will be your `Outlander` folder.
-4. Download the `Outlander.wabbajack` file from the [latest releases](https://github.com/thomasblasquez/outlander/releases).
+4. Download the `Outlander.wabbajack` file from the [latest releases](https://github.com/thomasblasquez/outlander/releases), or download from the Wabbajack gallery.
 5. Open the file with Wabbajack, and select the installation folder you created in step 3.
 6. Allow the installer to run. If you do not have Nexus Premium, Wabbajack will guide you through downloading each file you need. However, I highly recommend getting Nexus Premium if you are able.
-    - If you have any issues during this process, ask for help in #outlander-support in the [Discord](https://www.discord.gg/9fhSPjnwHh). Make sure to check the FAQ first!
 7. Once the installer has finished, open up your `Outlander` folder, then `Stock Game Folder`, and run `MWSE-Update.exe`.
 8. Launch `Mod Organizer 2.exe` from your `Outlander` folder, make sure Morrowind is selected in the executables dropdown, and hit run.
 9. Enjoy!!!
+
+If you have any issues during this process, ask for help in #outlander-support in the [Discord](https://www.discord.gg/9fhSPjnwHh). Make sure to check the FAQ first!
