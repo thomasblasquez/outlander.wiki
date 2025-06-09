@@ -153,7 +153,7 @@ Magic is the most powerful way to play in Morrowind, and that's still true in Ou
     - Calcinators are for purifying potions
     - Poisons can be brewed and applied to weapons.
 - New necromancy system
-    - Find three books titled "Necrocraft" to get started. Sharn, the "NOT a Necromancer" in the Balmora Mages Guild, *may* be able to help you if she likes you enough or you've done her a "favor."
+    - Find three books titled "Corpse Preparation" to get started. Sharn, the "NOT a Necromancer" in the Balmora Mages Guild, *may* be able to help you if she likes you enough or you've done her a "favor." You can also take the Bone Collector background at character creation to start with the books.
     - Get necromancy materials by butchering dead bodies and raiding burial grounds/ash pits
 - Be careful! If you fail to cast a spell, there's a chance to miscast it! A miscasted spell may have unforeseen consequences for the caster...
 - Make your own spells! Press B to open the new Spellmaker as long as your skill in a given school is high enough.
