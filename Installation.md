@@ -43,6 +43,8 @@ Make a save right before triggering the crash, then have it crash again. Join th
 ### My FPS is low!
 20-45 FPS is normal in cities and other heavily populated cells. This is an engine limitation and your hardware won't change this unless you are using particularly ancient silicon. Your RTX 5090 TI, Ryzen 9 5600x, and 512GB of RAM will not help you in Morrowind. We are limited to a single process thread and only 4GB of RAM.
 
+If your FPS is REALLY low (steady sub-15 numbers everywhere), try deleting `d3d9.dll` from your `Stock Game Folder`.
+
 ### I have a gameplay question
 Check out the [wiki](https://github.com/thomasblasquez/outlander/wiki/Gameplay). If your question is still unanswered, ask in `#outlander-discussion` or `#outlander-support` on the [Discord](https://www.discord.gg/9fhSPjnwHh).
 
