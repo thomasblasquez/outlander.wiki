@@ -20,7 +20,7 @@ Outlander is installed using [Wabbajack](https://www.wabbajack.org/), a free too
 8. Launch `Mod Organizer 2.exe` from your `Outlander` folder
 9. Ensure the Merged Grass mod is disabled.
 10. Make sure Morrowind is selected in the executables drop down, and hit run.
-11. In the main menu, click Options, select the Controls tab, and make sure your vanilla keybinds match the [Controls page.](https://github.com/thomasblasquez/outlander/wiki/Controls). You may customize these, but you may need to use the Mod Configuration Menu to change any modded keys to avoid conflicts.
+11. In the main menu, click Options, select the Controls tab, and make sure your vanilla keybinds match the [Controls page.](https://github.com/thomasblasquez/outlander/wiki/Controls). ***YOU NEED TO DO THIS! OTHERWISE YOU WILL HAVE KEYBIND CONFLICTS!*** You *may* customize these, but you will need to use the Mod Configuration Menu to change keybinds to avoid conflicts.
 12. Click New Game and enjoy!!!
 
 If you have any issues during this process, ask for help in #outlander-support in the [Discord](https://www.discord.gg/9fhSPjnwHh). Make sure to check the FAQ first!
